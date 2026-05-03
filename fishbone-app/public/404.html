@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 - 鱼骨图编辑器</title>
+  <style>
+    body { font-family: "PingFang SC","Microsoft YaHei",sans-serif; display:flex; align-items:center; justify-content:center; height:100vh; margin:0; background:#1e1e1e; color:#ccc; flex-direction:column; }
+    h1 { font-size:48px; margin:0; }
+    a { color:#4a9eff; margin-top:16px; }
+  </style>
+  <script>
+    const path = sessionStorage.getItem('redirect') || window.location.pathname
+    sessionStorage.setItem('redirect', path)
+    window.location.replace('/')
+  </script>
+</head>
+<body>
+  <h1>404</h1>
+  <p>页面未找到，正在跳转...</p>
+</body>
+</html>
